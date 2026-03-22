@@ -1,1 +1,1 @@
-- [] Set up package skeleton
+- [x] Set up package skeleton with src and tests directories

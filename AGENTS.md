@@ -1,6 +1,6 @@
 # Project Instructions for agents
 
-- Use the Python virtual environment located at `venv` for all your work.
+- Use the Python virtual environment located at `.venv` for all your work.
 - The main code for the project is located in the `src` directory.
 - Tests live in the `tests` directory and can be run using `pytest`.
 - For code quality, use `ruff` to check and format the code, and `mypy` for type checking.
@@ -9,4 +9,4 @@
 - Update the `README.md` file with any relevant information about the project, including how to run tests and any important details about the codebase.
 - Ask for confirmation before making destructive refactors. 
 - Keep track of the tasks completed in the `TASKS.md` file, and update it as you work on the project.
-- if you create new tasks update the `TASKS.md` file with the new tasks and mark them as incomplete until they are done.
+- If you create new tasks, update the `TASKS.md` file with the new tasks and mark them as incomplete until they are done.
